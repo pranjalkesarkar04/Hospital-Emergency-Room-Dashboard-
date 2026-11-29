@@ -49,3 +49,7 @@ Special thanks to Satish Dhawale Sir for his valuable guidance and support throu
 
 ## 👩‍💻 Author
 My Excel Dashboard Project Portfolio
+
+## 📥 Download Excel Project
+
+[Click here to download Excel Dashboard](Hospital%20Emergency%20Room%20Data%20final.xlsx)
